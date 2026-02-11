@@ -1,0 +1,782 @@
+
+R version 4.5.2 (2025-10-31 ucrt) -- "[Not] Part in a Rumble"
+Copyright (C) 2025 The R Foundation for Statistical Computing
+Platform: x86_64-w64-mingw32/x64
+
+R is free software and comes with ABSOLUTELY NO WARRANTY.
+You are welcome to redistribute it under certain conditions.
+Type 'license()' or 'licence()' for distribution details.
+
+  Natural language support but running in an English locale
+
+R is a collaborative project with many contributors.
+Type 'contributors()' for more information and
+'citation()' on how to cite R or R packages in publications.
+
+Type 'demo()' for some demos, 'help()' for on-line help, or
+'help.start()' for an HTML browser interface to help.
+Type 'q()' to quit R.
+
+[Workspace loaded from ~/.RData]
+
+> library(tidyverse)  #helps wrangle data
+Error in library(tidyverse) : there is no package called ‘tidyverse’
+
+> install.packages("tidyverse")
+WARNING: Rtools is required to build R packages but is not currently installed. Please download and install the appropriate version of Rtools before proceeding:
+
+https://cran.rstudio.com/bin/windows/Rtools/
+Installing package into ‘C:/Users/hp/AppData/Local/R/win-library/4.5’
+(as ‘lib’ is unspecified)
+also installing the dependencies ‘fastmap’, ‘sys’, ‘bit’, ‘ps’, ‘sass’, ‘digest’, ‘cachem’, ‘farver’, ‘labeling’, ‘RColorBrewer’, ‘viridisLite’, ‘rappdirs’, ‘rematch’, ‘askpass’, ‘base64enc’, ‘bit64’, ‘prettyunits’, ‘processx’, ‘evaluate’, ‘highr’, ‘xfun’, ‘yaml’, ‘bslib’, ‘fontawesome’, ‘htmltools’, ‘jquerylib’, ‘tinytex’, ‘backports’, ‘generics’, ‘glue’, ‘lifecycle’, ‘memoise’, ‘blob’, ‘DBI’, ‘R6’, ‘tidyselect’, ‘vctrs’, ‘withr’, ‘data.table’, ‘gtable’, ‘isoband’, ‘S7’, ‘scales’, ‘gargle’, ‘uuid’, ‘cellranger’, ‘curl’, ‘ids’, ‘rematch2’, ‘cpp11’, ‘pkgconfig’, ‘mime’, ‘openssl’, ‘timechange’, ‘utf8’, ‘systemfonts’, ‘textshaping’, ‘clipr’, ‘crayon’, ‘vroom’, ‘tzdb’, ‘progress’, ‘callr’, ‘fs’, ‘knitr’, ‘rmarkdown’, ‘selectr’, ‘stringi’, ‘broom’, ‘conflicted’, ‘cli’, ‘dbplyr’, ‘dplyr’, ‘dtplyr’, ‘forcats’, ‘ggplot2’, ‘googledrive’, ‘googlesheets4’, ‘haven’, ‘hms’, ‘httr’, ‘jsonlite’, ‘lubridate’, ‘magrittr’, ‘modelr’, ‘pillar’, ‘purrr’, ‘ragg’, ‘readr’, ‘readxl’, ‘reprex’, ‘rlang’, ‘rstudioapi’, ‘rvest’, ‘stringr’, ‘tibble’, ‘tidyr’, ‘xml2’
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/fastmap_1.2.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/sys_3.4.3.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/bit_4.6.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/ps_1.9.1.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/sass_0.4.10.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/digest_0.6.39.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/cachem_1.1.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/farver_2.1.2.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/labeling_0.4.3.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/RColorBrewer_1.1-3.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/viridisLite_0.4.3.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/rappdirs_0.3.4.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/rematch_2.0.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/askpass_1.2.1.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/base64enc_0.1-6.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/bit64_4.6.0-1.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/prettyunits_1.2.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/processx_3.8.6.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/evaluate_1.0.5.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/highr_0.11.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/xfun_0.56.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/yaml_2.3.12.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/bslib_0.10.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/fontawesome_0.5.3.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/htmltools_0.5.9.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/jquerylib_0.1.4.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/tinytex_0.58.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/backports_1.5.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/generics_0.1.4.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/glue_1.8.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/lifecycle_1.0.5.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/memoise_2.0.1.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/blob_1.3.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/DBI_1.2.3.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/R6_2.6.1.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/tidyselect_1.2.1.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/vctrs_0.7.1.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/withr_3.0.2.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/data.table_1.18.2.1.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/gtable_0.3.6.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/isoband_0.3.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/S7_0.2.1.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/scales_1.4.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/gargle_1.6.1.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/uuid_1.2-2.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/cellranger_1.1.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/curl_7.0.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/ids_1.0.1.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/rematch2_2.1.2.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/cpp11_0.5.3.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/pkgconfig_2.0.3.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/mime_0.13.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/openssl_2.3.4.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/timechange_0.4.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/utf8_1.2.6.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/systemfonts_1.3.1.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/textshaping_1.0.4.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/clipr_0.8.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/crayon_1.5.3.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/vroom_1.7.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/tzdb_0.5.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/progress_1.2.3.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/callr_3.7.6.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/fs_1.6.6.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/knitr_1.51.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/rmarkdown_2.30.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/selectr_0.5-1.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/stringi_1.8.7.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/broom_1.0.12.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/conflicted_1.2.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/cli_3.6.5.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/dbplyr_2.5.1.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/dplyr_1.2.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/dtplyr_1.3.2.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/forcats_1.0.1.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/ggplot2_4.0.2.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/googledrive_2.1.2.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/googlesheets4_1.1.2.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/haven_2.5.5.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/hms_1.1.4.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/httr_1.4.7.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/jsonlite_2.0.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/lubridate_1.9.5.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/magrittr_2.0.4.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/modelr_0.1.11.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/pillar_1.11.1.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/purrr_1.2.1.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/ragg_1.5.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/readr_2.1.6.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/readxl_1.4.5.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/reprex_2.1.1.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/rlang_1.1.7.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/rstudioapi_0.18.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/rvest_1.0.5.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/stringr_1.6.0.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/tibble_3.3.1.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/tidyr_1.3.2.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/xml2_1.5.2.zip'
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/tidyverse_2.0.0.zip'
+package ‘fastmap’ successfully unpacked and MD5 sums checked
+package ‘sys’ successfully unpacked and MD5 sums checked
+package ‘bit’ successfully unpacked and MD5 sums checked
+package ‘ps’ successfully unpacked and MD5 sums checked
+package ‘sass’ successfully unpacked and MD5 sums checked
+package ‘digest’ successfully unpacked and MD5 sums checked
+package ‘cachem’ successfully unpacked and MD5 sums checked
+package ‘farver’ successfully unpacked and MD5 sums checked
+package ‘labeling’ successfully unpacked and MD5 sums checked
+package ‘RColorBrewer’ successfully unpacked and MD5 sums checked
+package ‘viridisLite’ successfully unpacked and MD5 sums checked
+package ‘rappdirs’ successfully unpacked and MD5 sums checked
+package ‘rematch’ successfully unpacked and MD5 sums checked
+package ‘askpass’ successfully unpacked and MD5 sums checked
+package ‘base64enc’ successfully unpacked and MD5 sums checked
+package ‘bit64’ successfully unpacked and MD5 sums checked
+package ‘prettyunits’ successfully unpacked and MD5 sums checked
+package ‘processx’ successfully unpacked and MD5 sums checked
+package ‘evaluate’ successfully unpacked and MD5 sums checked
+package ‘highr’ successfully unpacked and MD5 sums checked
+package ‘xfun’ successfully unpacked and MD5 sums checked
+package ‘yaml’ successfully unpacked and MD5 sums checked
+package ‘bslib’ successfully unpacked and MD5 sums checked
+package ‘fontawesome’ successfully unpacked and MD5 sums checked
+package ‘htmltools’ successfully unpacked and MD5 sums checked
+package ‘jquerylib’ successfully unpacked and MD5 sums checked
+package ‘tinytex’ successfully unpacked and MD5 sums checked
+package ‘backports’ successfully unpacked and MD5 sums checked
+package ‘generics’ successfully unpacked and MD5 sums checked
+package ‘glue’ successfully unpacked and MD5 sums checked
+package ‘lifecycle’ successfully unpacked and MD5 sums checked
+package ‘memoise’ successfully unpacked and MD5 sums checked
+package ‘blob’ successfully unpacked and MD5 sums checked
+package ‘DBI’ successfully unpacked and MD5 sums checked
+package ‘R6’ successfully unpacked and MD5 sums checked
+package ‘tidyselect’ successfully unpacked and MD5 sums checked
+package ‘vctrs’ successfully unpacked and MD5 sums checked
+package ‘withr’ successfully unpacked and MD5 sums checked
+package ‘data.table’ successfully unpacked and MD5 sums checked
+package ‘gtable’ successfully unpacked and MD5 sums checked
+package ‘isoband’ successfully unpacked and MD5 sums checked
+package ‘S7’ successfully unpacked and MD5 sums checked
+package ‘scales’ successfully unpacked and MD5 sums checked
+package ‘gargle’ successfully unpacked and MD5 sums checked
+package ‘uuid’ successfully unpacked and MD5 sums checked
+package ‘cellranger’ successfully unpacked and MD5 sums checked
+package ‘curl’ successfully unpacked and MD5 sums checked
+package ‘ids’ successfully unpacked and MD5 sums checked
+package ‘rematch2’ successfully unpacked and MD5 sums checked
+package ‘cpp11’ successfully unpacked and MD5 sums checked
+package ‘pkgconfig’ successfully unpacked and MD5 sums checked
+package ‘mime’ successfully unpacked and MD5 sums checked
+package ‘openssl’ successfully unpacked and MD5 sums checked
+package ‘timechange’ successfully unpacked and MD5 sums checked
+package ‘utf8’ successfully unpacked and MD5 sums checked
+package ‘systemfonts’ successfully unpacked and MD5 sums checked
+package ‘textshaping’ successfully unpacked and MD5 sums checked
+package ‘clipr’ successfully unpacked and MD5 sums checked
+package ‘crayon’ successfully unpacked and MD5 sums checked
+package ‘vroom’ successfully unpacked and MD5 sums checked
+package ‘tzdb’ successfully unpacked and MD5 sums checked
+package ‘progress’ successfully unpacked and MD5 sums checked
+package ‘callr’ successfully unpacked and MD5 sums checked
+package ‘fs’ successfully unpacked and MD5 sums checked
+package ‘knitr’ successfully unpacked and MD5 sums checked
+package ‘rmarkdown’ successfully unpacked and MD5 sums checked
+package ‘selectr’ successfully unpacked and MD5 sums checked
+package ‘stringi’ successfully unpacked and MD5 sums checked
+package ‘broom’ successfully unpacked and MD5 sums checked
+package ‘conflicted’ successfully unpacked and MD5 sums checked
+package ‘cli’ successfully unpacked and MD5 sums checked
+package ‘dbplyr’ successfully unpacked and MD5 sums checked
+package ‘dplyr’ successfully unpacked and MD5 sums checked
+package ‘dtplyr’ successfully unpacked and MD5 sums checked
+package ‘forcats’ successfully unpacked and MD5 sums checked
+package ‘ggplot2’ successfully unpacked and MD5 sums checked
+package ‘googledrive’ successfully unpacked and MD5 sums checked
+package ‘googlesheets4’ successfully unpacked and MD5 sums checked
+package ‘haven’ successfully unpacked and MD5 sums checked
+package ‘hms’ successfully unpacked and MD5 sums checked
+package ‘httr’ successfully unpacked and MD5 sums checked
+package ‘jsonlite’ successfully unpacked and MD5 sums checked
+package ‘lubridate’ successfully unpacked and MD5 sums checked
+package ‘magrittr’ successfully unpacked and MD5 sums checked
+package ‘modelr’ successfully unpacked and MD5 sums checked
+package ‘pillar’ successfully unpacked and MD5 sums checked
+package ‘purrr’ successfully unpacked and MD5 sums checked
+package ‘ragg’ successfully unpacked and MD5 sums checked
+package ‘readr’ successfully unpacked and MD5 sums checked
+package ‘readxl’ successfully unpacked and MD5 sums checked
+package ‘reprex’ successfully unpacked and MD5 sums checked
+package ‘rlang’ successfully unpacked and MD5 sums checked
+package ‘rstudioapi’ successfully unpacked and MD5 sums checked
+package ‘rvest’ successfully unpacked and MD5 sums checked
+package ‘stringr’ successfully unpacked and MD5 sums checked
+package ‘tibble’ successfully unpacked and MD5 sums checked
+package ‘tidyr’ successfully unpacked and MD5 sums checked
+package ‘xml2’ successfully unpacked and MD5 sums checked
+package ‘tidyverse’ successfully unpacked and MD5 sums checked
+
+The downloaded binary packages are in
+	C:\Users\hp\AppData\Local\Temp\Rtmpm4tXEg\downloaded_packages
+> install.packages("lubridate")
+WARNING: Rtools is required to build R packages but is not currently installed. Please download and install the appropriate version of Rtools before proceeding:
+
+https://cran.rstudio.com/bin/windows/Rtools/
+Installing package into ‘C:/Users/hp/AppData/Local/R/win-library/4.5’
+(as ‘lib’ is unspecified)
+trying URL 'https://cran.rstudio.com/bin/windows/contrib/4.5/lubridate_1.9.5.zip'
+Content type 'application/zip' length 996627 bytes (973 KB)
+downloaded 973 KB
+
+package ‘lubridate’ successfully unpacked and MD5 sums checked
+
+The downloaded binary packages are in
+	C:\Users\hp\AppData\Local\Temp\Rtmpm4tXEg\downloaded_packages
+> library(tidyverse)
+── Attaching core tidyverse packages ──────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.2.0     ✔ readr     2.1.6
+✔ forcats   1.0.1     ✔ stringr   1.6.0
+✔ ggplot2   4.0.2     ✔ tibble    3.3.1
+✔ lubridate 1.9.5     ✔ tidyr     1.3.2
+✔ purrr     1.2.1     
+── Conflicts ────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package to force all conflicts to become errors
+> library(tidyverse)  #helps wrangle data
+> # Use the conflicted package to manage conflicts
+> library(conflicted)
+> 
+> # Set dplyr::filter and dplyr::lag as the default choices
+> conflict_prefer("filter", "dplyr")
+[conflicted] Will prefer dplyr::filter over any other package.
+> conflict_prefer("lag", "dplyr")
+[conflicted] Will prefer dplyr::lag over any other package.
+> 
+> #=====================
+> # STEP 1: COLLECT DATA
+> #=====================
+> # # Upload Divvy datasets (csv files) here
+> q1_2019 <- read_csv("Divvy_Trips_2019_Q1.csv")
+Error:
+! Divvy_Trips_2019_Q1.csv does not exist in current working directory:
+  C:/Users/hp/OneDrive/Documents.
+Run `rlang::last_trace()` to see where the error occurred.
+
+> setwd("C:/Users/hp/OneDrive/Desktop/case study")
+> 
+> library(tidyverse)  #helps wrangle data
+> # Use the conflicted package to manage conflicts
+> library(conflicted)
+> 
+> # Set dplyr::filter and dplyr::lag as the default choices
+> conflict_prefer("filter", "dplyr")
+[conflicted] Removing existing preference.
+[conflicted] Will prefer dplyr::filter over any other package.
+> conflict_prefer("lag", "dplyr")
+[conflicted] Removing existing preference.
+[conflicted] Will prefer dplyr::lag over any other package.
+> 
+> #=====================
+> # STEP 1: COLLECT DATA
+> #=====================
+> # # Upload Divvy datasets (csv files) here
+> q1_2019 <- read_csv("Divvy_Trips_2019_Q1.csv")
+Rows: 365069 Columns: 12                                                                           
+── Column specification ───────────────────────────────────────────────────────────────────────────
+Delimiter: ","
+chr  (4): from_station_name, to_station_name, usertype, gender
+dbl  (5): trip_id, bikeid, from_station_id, to_station_id, birthyear
+num  (1): tripduration
+dttm (2): start_time, end_time
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+> q1_2020 <- read_csv("Divvy_Trips_2020_Q1.csv")
+Rows: 426887 Columns: 13                                                                         
+── Column specification ───────────────────────────────────────────────────────────────────────────
+Delimiter: ","
+chr  (5): ride_id, rideable_type, start_station_name, end_station_name, member_casual
+dbl  (6): start_station_id, end_station_id, start_lat, start_lng, end_lat, end_lng
+dttm (2): started_at, ended_at
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+> 
+> 
+> #====================================================
+> # STEP 2: WRANGLE DATA AND COMBINE INTO A SINGLE FILE
+> #====================================================
+> # Compare column names each of the files
+> # While the names don't have to be in the same order, they DO need to match perfectly before we can use a command to join them into one file
+> colnames(q1_2019)
+ [1] "trip_id"           "start_time"        "end_time"          "bikeid"           
+ [5] "tripduration"      "from_station_id"   "from_station_name" "to_station_id"    
+ [9] "to_station_name"   "usertype"          "gender"            "birthyear"        
+> colnames(q1_2020)
+ [1] "ride_id"            "rideable_type"      "started_at"         "ended_at"          
+ [5] "start_station_name" "start_station_id"   "end_station_name"   "end_station_id"    
+ [9] "start_lat"          "start_lng"          "end_lat"            "end_lng"           
+[13] "member_casual"     
+> 
+> # Rename columns  to make them consistent with q1_2020 (as this will be the supposed going-forward table design for Divvy)
+> 
+> (q1_2019 <- rename(q1_2019
++                    ,ride_id = trip_id
++                    ,rideable_type = bikeid
++                    ,started_at = start_time
++                    ,ended_at = end_time
++                    ,start_station_name = from_station_name
++                    ,start_station_id = from_station_id
++                    ,end_station_name = to_station_name
++                    ,end_station_id = to_station_id
++                    ,member_casual = usertype
++ ))
+# A tibble: 365,069 × 12
+    ride_id started_at          ended_at            rideable_type tripduration start_station_id
+      <dbl> <dttm>              <dttm>                      <dbl>        <dbl>            <dbl>
+ 1 21742443 2019-01-01 00:04:37 2019-01-01 00:11:07          2167          390              199
+ 2 21742444 2019-01-01 00:08:13 2019-01-01 00:15:34          4386          441               44
+ 3 21742445 2019-01-01 00:13:23 2019-01-01 00:27:12          1524          829               15
+ 4 21742446 2019-01-01 00:13:45 2019-01-01 00:43:28           252         1783              123
+ 5 21742447 2019-01-01 00:14:52 2019-01-01 00:20:56          1170          364              173
+ 6 21742448 2019-01-01 00:15:33 2019-01-01 00:19:09          2437          216               98
+ 7 21742449 2019-01-01 00:16:06 2019-01-01 00:19:03          2708          177               98
+ 8 21742450 2019-01-01 00:18:41 2019-01-01 00:20:21          2796          100              211
+ 9 21742451 2019-01-01 00:18:43 2019-01-01 00:47:30          6205         1727              150
+10 21742452 2019-01-01 00:19:18 2019-01-01 00:24:54          3939          336              268
+# ℹ 365,059 more rows
+# ℹ 6 more variables: start_station_name <chr>, end_station_id <dbl>, end_station_name <chr>,
+#   member_casual <chr>, gender <chr>, birthyear <dbl>
+# ℹ Use `print(n = ...)` to see more rows
+> 
+> # Inspect the dataframes and look for incongruencies
+> str(q1_2019)
+spc_tbl_ [365,069 × 12] (S3: spec_tbl_df/tbl_df/tbl/data.frame)
+ $ ride_id           : num [1:365069] 21742443 21742444 21742445 21742446 21742447 ...
+ $ started_at        : POSIXct[1:365069], format: "2019-01-01 00:04:37" "2019-01-01 00:08:13" "2019-01-01 00:13:23" ...
+ $ ended_at          : POSIXct[1:365069], format: "2019-01-01 00:11:07" "2019-01-01 00:15:34" "2019-01-01 00:27:12" ...
+ $ rideable_type     : num [1:365069] 2167 4386 1524 252 1170 ...
+ $ tripduration      : num [1:365069] 390 441 829 1783 364 ...
+ $ start_station_id  : num [1:365069] 199 44 15 123 173 98 98 211 150 268 ...
+ $ start_station_name: chr [1:365069] "Wabash Ave & Grand Ave" "State St & Randolph St" "Racine Ave & 18th St" "California Ave & Milwaukee Ave" ...
+ $ end_station_id    : num [1:365069] 84 624 644 176 35 49 49 142 148 141 ...
+ $ end_station_name  : chr [1:365069] "Milwaukee Ave & Grand Ave" "Dearborn St & Van Buren St (*)" "Western Ave & Fillmore St (*)" "Clark St & Elm St" ...
+ $ member_casual     : chr [1:365069] "Subscriber" "Subscriber" "Subscriber" "Subscriber" ...
+ $ gender            : chr [1:365069] "Male" "Female" "Female" "Male" ...
+ $ birthyear         : num [1:365069] 1989 1990 1994 1993 1994 ...
+ - attr(*, "spec")=
+  .. cols(
+  ..   trip_id = col_double(),
+  ..   start_time = col_datetime(format = ""),
+  ..   end_time = col_datetime(format = ""),
+  ..   bikeid = col_double(),
+  ..   tripduration = col_number(),
+  ..   from_station_id = col_double(),
+  ..   from_station_name = col_character(),
+  ..   to_station_id = col_double(),
+  ..   to_station_name = col_character(),
+  ..   usertype = col_character(),
+  ..   gender = col_character(),
+  ..   birthyear = col_double()
+  .. )
+ - attr(*, "problems")=<externalptr> 
+> str(q1_2020)
+spc_tbl_ [426,887 × 13] (S3: spec_tbl_df/tbl_df/tbl/data.frame)
+ $ ride_id           : chr [1:426887] "EACB19130B0CDA4A" "8FED874C809DC021" "789F3C21E472CA96" "C9A388DAC6ABF313" ...
+ $ rideable_type     : chr [1:426887] "docked_bike" "docked_bike" "docked_bike" "docked_bike" ...
+ $ started_at        : POSIXct[1:426887], format: "2020-01-21 20:06:59" "2020-01-30 14:22:39" "2020-01-09 19:29:26" ...
+ $ ended_at          : POSIXct[1:426887], format: "2020-01-21 20:14:30" "2020-01-30 14:26:22" "2020-01-09 19:32:17" ...
+ $ start_station_name: chr [1:426887] "Western Ave & Leland Ave" "Clark St & Montrose Ave" "Broadway & Belmont Ave" "Clark St & Randolph St" ...
+ $ start_station_id  : num [1:426887] 239 234 296 51 66 212 96 96 212 38 ...
+ $ end_station_name  : chr [1:426887] "Clark St & Leland Ave" "Southport Ave & Irving Park Rd" "Wilton Ave & Belmont Ave" "Fairbanks Ct & Grand Ave" ...
+ $ end_station_id    : num [1:426887] 326 318 117 24 212 96 212 212 96 100 ...
+ $ start_lat         : num [1:426887] 42 42 41.9 41.9 41.9 ...
+ $ start_lng         : num [1:426887] -87.7 -87.7 -87.6 -87.6 -87.6 ...
+ $ end_lat           : num [1:426887] 42 42 41.9 41.9 41.9 ...
+ $ end_lng           : num [1:426887] -87.7 -87.7 -87.7 -87.6 -87.6 ...
+ $ member_casual     : chr [1:426887] "member" "member" "member" "member" ...
+ - attr(*, "spec")=
+  .. cols(
+  ..   ride_id = col_character(),
+  ..   rideable_type = col_character(),
+  ..   started_at = col_datetime(format = ""),
+  ..   ended_at = col_datetime(format = ""),
+  ..   start_station_name = col_character(),
+  ..   start_station_id = col_double(),
+  ..   end_station_name = col_character(),
+  ..   end_station_id = col_double(),
+  ..   start_lat = col_double(),
+  ..   start_lng = col_double(),
+  ..   end_lat = col_double(),
+  ..   end_lng = col_double(),
+  ..   member_casual = col_character()
+  .. )
+ - attr(*, "problems")=<externalptr> 
+> 
+> # Convert ride_id and rideable_type to character so that they can stack correctly
+> q1_2019 <-  mutate(q1_2019, ride_id = as.character(ride_id)
++                    ,rideable_type = as.character(rideable_type)) 
+> 
+> # Stack individual quarter's data frames into one big data frame
+> all_trips <- bind_rows(q1_2019, q1_2020)#, q3_2019)#, q4_2019, q1_2020)
+> 
+> # Remove lat, long, birthyear, and gender fields as this data was dropped beginning in 2020
+> all_trips <- all_trips %>%  
++     select(-c(start_lat, start_lng, end_lat, end_lng, birthyear, gender,  "tripduration"))
+> 
+> 
+> 
+> 
+> 
+> 
+> #======================================================
+> # STEP 3: CLEAN UP AND ADD DATA TO PREPARE FOR ANALYSIS
+> #======================================================
+> # Inspect the new table that has been created
+> colnames(all_trips)  #List of column names
+[1] "ride_id"            "started_at"         "ended_at"           "rideable_type"     
+[5] "start_station_id"   "start_station_name" "end_station_id"     "end_station_name"  
+[9] "member_casual"     
+> nrow(all_trips)  #How many rows are in data frame?
+[1] 791956
+> dim(all_trips)  #Dimensions of the data frame?
+[1] 791956      9
+> head(all_trips)  #See the first 6 rows of data frame.  Also tail(all_trips)
+# A tibble: 6 × 9
+  ride_id started_at          ended_at            rideable_type start_station_id start_station_name
+  <chr>   <dttm>              <dttm>              <chr>                    <dbl> <chr>             
+1 217424… 2019-01-01 00:04:37 2019-01-01 00:11:07 2167                       199 Wabash Ave & Gran…
+2 217424… 2019-01-01 00:08:13 2019-01-01 00:15:34 4386                        44 State St & Randol…
+3 217424… 2019-01-01 00:13:23 2019-01-01 00:27:12 1524                        15 Racine Ave & 18th…
+4 217424… 2019-01-01 00:13:45 2019-01-01 00:43:28 252                        123 California Ave & …
+5 217424… 2019-01-01 00:14:52 2019-01-01 00:20:56 1170                       173 Mies van der Rohe…
+6 217424… 2019-01-01 00:15:33 2019-01-01 00:19:09 2437                        98 LaSalle St & Wash…
+# ℹ 3 more variables: end_station_id <dbl>, end_station_name <chr>, member_casual <chr>
+> str(all_trips)  #See list of columns and data types (numeric, character, etc)
+tibble [791,956 × 9] (S3: tbl_df/tbl/data.frame)
+ $ ride_id           : chr [1:791956] "21742443" "21742444" "21742445" "21742446" ...
+ $ started_at        : POSIXct[1:791956], format: "2019-01-01 00:04:37" "2019-01-01 00:08:13" "2019-01-01 00:13:23" ...
+ $ ended_at          : POSIXct[1:791956], format: "2019-01-01 00:11:07" "2019-01-01 00:15:34" "2019-01-01 00:27:12" ...
+ $ rideable_type     : chr [1:791956] "2167" "4386" "1524" "252" ...
+ $ start_station_id  : num [1:791956] 199 44 15 123 173 98 98 211 150 268 ...
+ $ start_station_name: chr [1:791956] "Wabash Ave & Grand Ave" "State St & Randolph St" "Racine Ave & 18th St" "California Ave & Milwaukee Ave" ...
+ $ end_station_id    : num [1:791956] 84 624 644 176 35 49 49 142 148 141 ...
+ $ end_station_name  : chr [1:791956] "Milwaukee Ave & Grand Ave" "Dearborn St & Van Buren St (*)" "Western Ave & Fillmore St (*)" "Clark St & Elm St" ...
+ $ member_casual     : chr [1:791956] "Subscriber" "Subscriber" "Subscriber" "Subscriber" ...
+> summary(all_trips)  #Statistical summary of data. Mainly for numerics
+   ride_id            started_at                     ended_at                   rideable_type     
+ Length:791956      Min.   :2019-01-01 00:04:37   Min.   :2019-01-01 00:11:07   Length:791956     
+ Class :character   1st Qu.:2019-02-28 17:04:04   1st Qu.:2019-02-28 17:15:58   Class :character  
+ Mode  :character   Median :2020-01-07 12:48:50   Median :2020-01-07 13:02:50   Mode  :character  
+                    Mean   :2019-09-01 11:58:08   Mean   :2019-09-01 12:17:52                     
+                    3rd Qu.:2020-02-19 19:31:54   3rd Qu.:2020-02-19 19:51:54                     
+                    Max.   :2020-03-31 23:51:34   Max.   :2020-05-19 20:10:34                     
+                                                                                                  
+ start_station_id start_station_name end_station_id  end_station_name   member_casual     
+ Min.   :  2.0    Length:791956      Min.   :  2.0   Length:791956      Length:791956     
+ 1st Qu.: 77.0    Class :character   1st Qu.: 77.0   Class :character   Class :character  
+ Median :174.0    Mode  :character   Median :174.0   Mode  :character   Mode  :character  
+ Mean   :204.4                       Mean   :204.4                                        
+ 3rd Qu.:291.0                       3rd Qu.:291.0                                        
+ Max.   :675.0                       Max.   :675.0                                        
+                                     NA's   :1                                            
+> 
+> # There are a few problems we will need to fix:
+> # (1) In the "member_casual" column, there are two names for members ("member" and "Subscriber") and two names for casual riders ("Customer" and "casual"). We will need to consolidate that from four to two labels.
+> # (2) The data can only be aggregated at the ride-level, which is too granular. We will want to add some additional columns of data -- such as day, month, year -- that provide additional opportunities to aggregate the data.
+> # (3) We will want to add a calculated field for length of ride since the 2020Q1 data did not have the "tripduration" column. We will add "ride_length" to the entire dataframe for consistency.
+> # (4) There are some rides where tripduration shows up as negative, including several hundred rides where Divvy took bikes out of circulation for Quality Control reasons. We will want to delete these rides.
+> 
+> # In the "member_casual" column, replace "Subscriber" with "member" and "Customer" with "casual"
+> # Before 2020, Divvy used different labels for these two types of riders ... we will want to make our dataframe consistent with their current nomenclature
+> # N.B.: "Level" is a special property of a column that is retained even if a subset does not contain any values from a specific level
+> # Begin by seeing how many observations fall under each usertype
+> table(all_trips$member_casual)
+
+    casual   Customer     member Subscriber 
+     48480      23163     378407     341906 
+> 
+> # Reassign to the desired values (we will go with the current 2020 labels)
+> all_trips <-  all_trips %>% 
++     mutate(member_casual = recode(member_casual
++                                   ,"Subscriber" = "member"
++                                   ,"Customer" = "casual"))
+> 
+> # Check to make sure the proper number of observations were reassigned
+> table(all_trips$member_casual)
+
+casual member 
+ 71643 720313 
+> 
+> # Add columns that list the date, month, day, and year of each ride
+> # This will allow us to aggregate ride data for each month, day, or year ... before completing these operations we could only aggregate at the ride level
+> # https://www.statmethods.net/input/dates.html more on date formats in R found at that link
+> all_trips$date <- as.Date(all_trips$started_at) #The default format is yyyy-mm-dd
+> all_trips$month <- format(as.Date(all_trips$date), "%m")
+> all_trips$day <- format(as.Date(all_trips$date), "%d")
+> all_trips$year <- format(as.Date(all_trips$date), "%Y")
+> all_trips$day_of_week <- format(as.Date(all_trips$date), "%A")
+> 
+> # Add a "ride_length" calculation to all_trips (in seconds)
+> # https://stat.ethz.ch/R-manual/R-devel/library/base/html/difftime.html
+> all_trips$ride_length <- difftime(all_trips$ended_at,all_trips$started_at)
+> 
+> # Inspect the structure of the columns
+> str(all_trips)
+tibble [791,956 × 15] (S3: tbl_df/tbl/data.frame)
+ $ ride_id           : chr [1:791956] "21742443" "21742444" "21742445" "21742446" ...
+ $ started_at        : POSIXct[1:791956], format: "2019-01-01 00:04:37" "2019-01-01 00:08:13" "2019-01-01 00:13:23" ...
+ $ ended_at          : POSIXct[1:791956], format: "2019-01-01 00:11:07" "2019-01-01 00:15:34" "2019-01-01 00:27:12" ...
+ $ rideable_type     : chr [1:791956] "2167" "4386" "1524" "252" ...
+ $ start_station_id  : num [1:791956] 199 44 15 123 173 98 98 211 150 268 ...
+ $ start_station_name: chr [1:791956] "Wabash Ave & Grand Ave" "State St & Randolph St" "Racine Ave & 18th St" "California Ave & Milwaukee Ave" ...
+ $ end_station_id    : num [1:791956] 84 624 644 176 35 49 49 142 148 141 ...
+ $ end_station_name  : chr [1:791956] "Milwaukee Ave & Grand Ave" "Dearborn St & Van Buren St (*)" "Western Ave & Fillmore St (*)" "Clark St & Elm St" ...
+ $ member_casual     : chr [1:791956] "member" "member" "member" "member" ...
+ $ date              : Date[1:791956], format: "2019-01-01" "2019-01-01" "2019-01-01" ...
+ $ month             : chr [1:791956] "01" "01" "01" "01" ...
+ $ day               : chr [1:791956] "01" "01" "01" "01" ...
+ $ year              : chr [1:791956] "2019" "2019" "2019" "2019" ...
+ $ day_of_week       : chr [1:791956] "Tuesday" "Tuesday" "Tuesday" "Tuesday" ...
+ $ ride_length       : 'difftime' num [1:791956] 390 441 829 1783 ...
+  ..- attr(*, "units")= chr "secs"
+> 
+> # Convert "ride_length" from Factor to numeric so we can run calculations on the data
+> is.factor(all_trips$ride_length)
+[1] FALSE
+> all_trips$ride_length <- as.numeric(as.character(all_trips$ride_length))
+> is.numeric(all_trips$ride_length)
+[1] TRUE
+> 
+> # Remove "bad" data
+> # The dataframe includes a few hundred entries when bikes were taken out of docks and checked for quality by Divvy or ride_length was negative
+> # We will create a new version of the dataframe (v2) since data is being removed
+> # https://www.datasciencemadesimple.com/delete-or-drop-rows-in-r-with-conditions-2/
+> all_trips_v2 <- all_trips[!(all_trips$start_station_name == "HQ QR" | all_trips$ride_length<0),]
+> 
+> #=====================================
+> # STEP 4: CONDUCT DESCRIPTIVE ANALYSIS
+> #=====================================
+> # Descriptive analysis on ride_length (all figures in seconds)
+> mean(all_trips_v2$ride_length) #straight average (total ride length / rides)
+[1] 1189.459
+> median(all_trips_v2$ride_length) #midpoint number in the ascending array of ride lengths
+[1] 539
+> max(all_trips_v2$ride_length) #longest ride
+[1] 10632022
+> min(all_trips_v2$ride_length) #shortest ride
+[1] 1
+> 
+> # You can condense the four lines above to one line using summary() on the specific attribute
+> summary(all_trips_v2$ride_length)
+    Min.  1st Qu.   Median     Mean  3rd Qu.     Max. 
+       1      331      539     1190      912 10632022 
+> 
+> # Compare members and casual users
+> aggregate(all_trips_v2$ride_length ~ all_trips_v2$member_casual, FUN = mean)
+  all_trips_v2$member_casual all_trips_v2$ride_length
+1                     casual                5372.7839
+2                     member                 795.2523
+> aggregate(all_trips_v2$ride_length ~ all_trips_v2$member_casual, FUN = median)
+  all_trips_v2$member_casual all_trips_v2$ride_length
+1                     casual                     1393
+2                     member                      508
+> aggregate(all_trips_v2$ride_length ~ all_trips_v2$member_casual, FUN = max)
+  all_trips_v2$member_casual all_trips_v2$ride_length
+1                     casual                 10632022
+2                     member                  6096428
+> aggregate(all_trips_v2$ride_length ~ all_trips_v2$member_casual, FUN = min)
+  all_trips_v2$member_casual all_trips_v2$ride_length
+1                     casual                        2
+2                     member                        1
+> 
+> # See the average ride time by each day for members vs casual users
+> aggregate(all_trips_v2$ride_length ~ all_trips_v2$member_casual + all_trips_v2$day_of_week, FUN = mean)
+   all_trips_v2$member_casual all_trips_v2$day_of_week all_trips_v2$ride_length
+1                      casual                   Friday                6090.7373
+2                      member                   Friday                 796.7338
+3                      casual                   Monday                4752.0504
+4                      member                   Monday                 822.3112
+5                      casual                 Saturday                4950.7708
+6                      member                 Saturday                 974.0730
+7                      casual                   Sunday                5061.3044
+8                      member                   Sunday                 972.9383
+9                      casual                 Thursday                8451.6669
+10                     member                 Thursday                 707.2093
+11                     casual                  Tuesday                4561.8039
+12                     member                  Tuesday                 769.4416
+13                     casual                Wednesday                4480.3724
+14                     member                Wednesday                 711.9838
+> 
+> # Notice that the days of the week are out of order. Let's fix that.
+> all_trips_v2$day_of_week <- ordered(all_trips_v2$day_of_week, levels=c("Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"))
+> 
+> # Now, let's run the average ride time by each day for members vs casual users
+> aggregate(all_trips_v2$ride_length ~ all_trips_v2$member_casual + all_trips_v2$day_of_week, FUN = mean)
+   all_trips_v2$member_casual all_trips_v2$day_of_week all_trips_v2$ride_length
+1                      casual                   Sunday                5061.3044
+2                      member                   Sunday                 972.9383
+3                      casual                   Monday                4752.0504
+4                      member                   Monday                 822.3112
+5                      casual                  Tuesday                4561.8039
+6                      member                  Tuesday                 769.4416
+7                      casual                Wednesday                4480.3724
+8                      member                Wednesday                 711.9838
+9                      casual                 Thursday                8451.6669
+10                     member                 Thursday                 707.2093
+11                     casual                   Friday                6090.7373
+12                     member                   Friday                 796.7338
+13                     casual                 Saturday                4950.7708
+14                     member                 Saturday                 974.0730
+> 
+> # analyze ridership data by type and weekday
+> all_trips_v2 %>% 
++     mutate(weekday = wday(started_at, label = TRUE)) %>%  #creates weekday field using wday()
++     group_by(member_casual, weekday) %>%  #groups by usertype and weekday
++     summarise(number_of_rides = n()							#calculates the number of rides and average duration 
++               ,average_duration = mean(ride_length)) %>% 		# calculates the average duration
++     arrange(member_casual, weekday)								# sorts
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by member_casual and weekday.
+ℹ Output is grouped by member_casual.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(member_casual, weekday))` for per-operation grouping instead.
+# A tibble: 14 × 4
+# Groups:   member_casual [2]
+   member_casual weekday number_of_rides average_duration
+   <chr>         <ord>             <int>            <dbl>
+ 1 casual        Sun               18652            5061.
+ 2 casual        Mon                5591            4752.
+ 3 casual        Tue                7311            4562.
+ 4 casual        Wed                7690            4480.
+ 5 casual        Thu                7147            8452.
+ 6 casual        Fri                8013            6091.
+ 7 casual        Sat               13473            4951.
+ 8 member        Sun               60197             973.
+ 9 member        Mon              110430             822.
+10 member        Tue              127974             769.
+11 member        Wed              121902             712.
+12 member        Thu              125228             707.
+13 member        Fri              115168             797.
+14 member        Sat               59413             974.
+> 
+> # Let's visualize the number of rides by rider type
+> all_trips_v2 %>% 
++     mutate(weekday = wday(started_at, label = TRUE)) %>% 
++     group_by(member_casual, weekday) %>% 
++     summarise(number_of_rides = n()
++               ,average_duration = mean(ride_length)) %>% 
++     arrange(member_casual, weekday)  %>% 
++     ggplot(aes(x = weekday, y = number_of_rides, fill = member_casual)) +
++     geom_col(position = "dodge")
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by member_casual and weekday.
+ℹ Output is grouped by member_casual.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(member_casual, weekday))` for per-operation grouping instead.
+> 
+> # Let's create a visualization for average duration
+> all_trips_v2 %>% 
++     mutate(weekday = wday(started_at, label = TRUE)) %>% 
++     group_by(member_casual, weekday) %>% 
++     summarise(number_of_rides = n()
++               ,average_duration = mean(ride_length)) %>% 
++     arrange(member_casual, weekday)  %>% 
++     ggplot(aes(x = weekday, y = average_duration, fill = member_casual)) +
++     geom_col(position = "dodge")
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by member_casual and weekday.
+ℹ Output is grouped by member_casual.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(member_casual, weekday))` for per-operation grouping instead.
+> 
+> #=================================================
+> # STEP 5: EXPORT SUMMARY FILE FOR FURTHER ANALYSIS
+> #=================================================
+> # Create a csv file that we will visualize in Excel, Tableau, or my presentation software
+> # N.B.: This file location is for a Mac. If you are working on a PC, change the file location accordingly (most likely "C:\Users\YOUR_USERNAME\Desktop\...") to export the data. You can read more here: https://datatofish.com/export-dataframe-to-csv-in-r/
+> counts <- aggregate(all_trips_v2$ride_length ~ all_trips_v2$member_casual + all_trips_v2$day_of_week, FUN = mean)
+> write.csv(counts, file = 'avg_ride_length.csv')
+> 
+> 
+> 
+> 
+> 
+> View(all_trips_v2)
+> 
+> #====================================================
+> # PREPARING DATA FOR TABLEAU
+> #====================================================
+> 
+> tableau_data <- all_trips_v2 %>%
++     mutate(weekday = wday(started_at, label = TRUE)) %>%
++     group_by(member_casual, weekday, month, year) %>%
++     summarise(
++         number_of_rides = n(),
++         average_duration = mean(ride_length),
++         .groups = 'drop'
++     )
+> 
+> write.csv(tableau_data, file = 'divvy_analysis_for_tableau.csv', row.names = FALSE)
+> check_file <- read.csv("divvy_analysis_for_tableau.csv")
+> head(check_file)
+  member_casual weekday month year number_of_rides average_duration
+1        casual     Sun     1 2019             573         1735.628
+2        casual     Sun     1 2020             920        12828.039
+3        casual     Sun     2 2019             439         3918.522
+4        casual     Sun     2 2020            4743         7476.996
+5        casual     Sun     3 2019            2754         2426.002
+6        casual     Sun     3 2020            9223         4092.194
+> #====================================================
+> # PREPARING DATA FOR TABLEAU MAP
+> #====================================================
+> 
+> # Grouping by station and coordinates to get the total rides per location
+> map_data <- all_trips_v2 %>%
++     group_by(start_station_name, start_lat, start_lng, member_casual) %>%
++     summarise(number_of_rides = n(), .groups = 'drop') %>%
++     filter(!is.na(start_station_name))
+Error in `group_by()`:
+! Must group by variables found in `.data`.
+Column `start_lat` is not found.
+Column `start_lng` is not found.
+Run `rlang::last_trace()` to see where the error occurred.
+
+> #====================================================
+> # FIXING AND PREPARING DATA FOR TABLEAU MAP
+> #====================================================
+> 
+> # 1. Extract unique stations with their coordinates from the original 2020 data
+> station_coords <- q1_2020 %>%
++     group_by(start_station_name) %>%
++     summarise(start_lat = mean(start_lat, na.rm = TRUE),
++               start_lng = mean(start_lng, na.rm = TRUE),
++               .groups = 'drop')
+> 
+> # 2. Join these coordinates with your cleaned data (all_trips_v2)
+> map_data <- all_trips_v2 %>%
++     left_join(station_coords, by = "start_station_name") %>%
++     group_by(start_station_name, start_lat, start_lng, member_casual) %>%
++     summarise(number_of_rides = n(), .groups = 'drop') %>%
++     filter(!is.na(start_station_name) & !is.na(start_lat))
+> 
+> # 3. Export the final map data
+> write.csv(map_data, file = 'divvy_map_data.csv', row.names = FALSE)
+> 
+> print("Fixed! The file 'divvy_map_data.csv' is now ready with coordinates.")
+[1] "Fixed! The file 'divvy_map_data.csv' is now ready with coordinates."
+> save.image("C:/Users/hp/OneDrive/Desktop/case study/cyclistic-bike-share-analysis.RData")
+> writeLines(as.character(rstudioapi::getSourceEditorContext()$contents), "Desktop/case study/final_r_code.R")
